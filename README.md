@@ -16,9 +16,9 @@ I study Electronic and Telecommunications Engineering at the University of Morat
       Speech, destination clarification, and Nav2 on a real robot
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/sahas-eashan/openvla-oft-case-study"><img src="media/libero-bottle-placement.gif" width="240" alt="A LIBERO robot arm puts a wine bottle on a rack"></a><br>
-      <strong>OpenVLA-OFT rollout</strong><br>
-      Bottle placement in LIBERO using the QLoRA checkpoint
+      <a href="https://github.com/sahas-eashan/openvla-oft-case-study"><img src="media/unitree-go2-d1.jpg" width="240" alt="Unitree Go2 with a D1 arm mounted on its back"></a><br>
+      <strong>Unitree Go2 + D1</strong><br>
+      Mobile manipulation setup for our final-year project
     </td>
   </tr>
 </table>
