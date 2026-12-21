@@ -16,9 +16,9 @@ I study Electronic and Telecommunications Engineering at the University of Morat
       Speech, destination clarification, and Nav2 on a real robot
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/sahas-eashan/openvla-oft-case-study"><img src="media/go2-d1-kinematic.gif" width="240" alt="Simulated Unitree Go2 with the D1 arm moving through a scripted pose sequence"></a><br>
+      <a href="https://github.com/sahas-eashan/openvla-oft-case-study"><img src="media/go2-d1-hardware-demo.gif" width="240" alt="Hardware demo of the Unitree Go2 and D1 arm"></a><br>
       <strong>Unitree Go2 + D1</strong><br>
-      Simulated arm motion · <a href="media/unitree-go2-d1.jpg">hardware photo</a>
+      Hardware demo (4× playback) · <a href="media/unitree-go2-d1.jpg">hardware photo</a>
     </td>
   </tr>
 </table>
