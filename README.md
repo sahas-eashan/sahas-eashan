@@ -13,7 +13,7 @@ I study Electronic and Telecommunications Engineering at the University of Morat
     <td width="50%" align="center">
       <a href="https://github.com/Unitree-Go2-Physical-AI-Integration/Unitree_go2_Voice_2_nav"><img src="https://raw.githubusercontent.com/Unitree-Go2-Physical-AI-Integration/Unitree_go2_Voice_2_nav/master/docs/media/voice_nav_demo.gif" width="240" alt="Unitree Go2 navigating to a requested destination"></a><br>
       <strong>Go2 voice navigation</strong><br>
-      Speech, destination clarification, and Nav2 on a real robot
+      Speech, destination clarification, and Nav2 on a real robot<br>Edited highlights (≈6× playback during the walk)
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/sahas-eashan/openvla-oft-case-study"><img src="media/go2-d1-hardware-demo.gif" width="240" alt="Hardware demo of the Unitree Go2 and D1 arm"></a><br>
