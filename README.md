@@ -1,8 +1,10 @@
 # Sahas Eashan
 
-**Robotics software engineer.** I connect AI to real robots: SLAM and Nav2 on a Unitree Go2, LLM agents that drive robot behaviour, and vision-language-action policies for manipulation.
+Final-year Electronic & Telecommunication Engineering student at the University of Moratuwa (CGPA 3.89/4.00), graduating in 2027.
 
-Final-year Electronic & Telecommunication Engineering at the University of Moratuwa (CGPA 3.89/4.00). Former robotics engineering intern at WSO2 (now Choreo Labs). Open to robotics software, AI and research engineering roles worldwide.
+I build software that connects AI to real robots: SLAM and Nav2 on a Unitree Go2, LLM agents that drive robot behaviour, and vision-language-action policies for manipulation. I did a robotics engineering internship at WSO2 (now Choreo Labs).
+
+**Looking for robotics software, AI and research engineering roles, anywhere in the world.**
 
 [LinkedIn](https://linkedin.com/in/sahas-eashan-55b35b29a) · [Medium](https://medium.com/@sahaseashangalle) · [Email](mailto:sahaseashangalle@gmail.com) · [Go2 projects](https://github.com/Unitree-Go2-Physical-AI-Integration)
 
