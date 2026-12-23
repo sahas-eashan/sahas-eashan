@@ -1,4 +1,4 @@
-<a href="https://github.com/Unitree-Go2-Physical-AI-Integration"><img src="media/banner.svg" width="100%" alt="Sahas Eashan. Final-year EE student at the University of Moratuwa, graduating 2027. I build software that connects AI to real robots: ROS 2, Nav2, SLAM, VLA policies, LLM agents."></a>
+<img src="media/dog-walk.svg" width="100%" alt="A small robot dog trotting across the page">
 
 <p align="center">
   <a href="https://linkedin.com/in/sahas-eashan-55b35b29a"><img src="https://img.shields.io/badge/LinkedIn-121418?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2Y1YTUyNCIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDItMy4wNC0xLjg1LTMuMDQtMS44NSAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4%3D" alt="LinkedIn"></a>
@@ -7,11 +7,10 @@
   <a href="https://github.com/Unitree-Go2-Physical-AI-Integration"><img src="https://img.shields.io/badge/Go2_projects-121418?style=for-the-badge&logo=ros&logoColor=f5a524" alt="Go2 projects on GitHub"></a>
 </p>
 
-I'm a final-year Electronic & Telecommunication Engineering student at the University of Moratuwa. I did a robotics engineering internship at WSO2 (now Choreo Labs), where I worked on navigation and LLM agents for a Unitree Go2. My final-year project is a Go2 with an arm that uses vision and touch to handle fragile objects.
+I'm Sahas, a final-year Electronic & Telecommunication Engineering student at the University of Moratuwa. I did a robotics engineering internship at WSO2 (now Choreo Labs), where I worked on navigation and LLM agents for a Unitree Go2. My final-year project is a Go2 with an arm that uses vision and touch to handle fragile objects.
 
 **Looking for robotics software, AI and research engineering roles, anywhere in the world.**
 
-<img src="media/highlights.svg" width="100%" alt="6 open-source ROS 2 repos for the Unitree Go2. 36% lower peak training memory with 4-bit QLoRA on a 7B VLA. 9 first places in national hackathons and contests. CGPA 3.89 out of 4.00.">
 
 <table>
   <tr>
@@ -77,9 +76,23 @@ With one seed per method, the success difference is not statistically significan
 
 ## <img src="media/icons/chip.svg" width="22" height="22" alt=""> Tools
 
-<img src="https://skillicons.dev/icons?i=ros,py,cpp,c,pytorch,opencv,docker,linux,aws,fastapi,git,blender&theme=dark" alt="ROS, Python, C++, C, PyTorch, OpenCV, Docker, Linux, AWS, FastAPI, Git, Blender">
+**AI and agents**<br>
+<img src="https://img.shields.io/badge/CrewAI-121418?style=for-the-badge&logo=crewai&logoColor=f5a524" alt="CrewAI">
+<img src="https://img.shields.io/badge/LangGraph-121418?style=for-the-badge&logo=langgraph&logoColor=f5a524" alt="LangGraph">
+<img src="https://img.shields.io/badge/LangChain-121418?style=for-the-badge&logo=langchain&logoColor=f5a524" alt="LangChain">
+<img src="https://img.shields.io/badge/Hugging_Face-121418?style=for-the-badge&logo=huggingface&logoColor=f5a524" alt="Hugging Face">
+<img src="https://img.shields.io/badge/PyTorch-121418?style=for-the-badge&logo=pytorch&logoColor=f5a524" alt="PyTorch">
+<img src="https://img.shields.io/badge/OpenAI_Realtime-121418?style=for-the-badge" alt="OpenAI Realtime">
 
-Also: Nav2, SLAM Toolbox, MoveIt Servo, Gazebo, MuJoCo, Unitree SDK2, LoRA/QLoRA, LangGraph, CrewAI, OpenAI Realtime API, STM32, ESP32.
+**Robotics**<br>
+<img src="https://img.shields.io/badge/ROS_2-121418?style=for-the-badge&logo=ros&logoColor=f5a524" alt="ROS 2">
+<img src="https://img.shields.io/badge/Python-121418?style=for-the-badge&logo=python&logoColor=f5a524" alt="Python">
+<img src="https://img.shields.io/badge/C%2B%2B-121418?style=for-the-badge&logo=cplusplus&logoColor=f5a524" alt="C++">
+<img src="https://img.shields.io/badge/OpenCV-121418?style=for-the-badge&logo=opencv&logoColor=f5a524" alt="OpenCV">
+<img src="https://img.shields.io/badge/Blender-121418?style=for-the-badge&logo=blender&logoColor=f5a524" alt="Blender">
+<img src="https://img.shields.io/badge/MuJoCo-121418?style=for-the-badge" alt="MuJoCo">
+
+Also: Nav2, SLAM Toolbox, MoveIt Servo, Gazebo, Unitree SDK2, LoRA and QLoRA fine-tuning, STM32, ESP32.
 
 [LeetCode](https://leetcode.com/u/sahas_eashan/) · [HackerRank](https://www.hackerrank.com/profile/sahas_eashan)
 
