@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="title desc">
+<title id="title">Sahas Eashan</title>
+<desc id="desc">A robot dog trotting along a LiDAR scan line. Final-year Electronic and Telecommunication Engineering student building software that connects AI to real robots.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#121418"/><stop offset="1" stop-color="#0b0c0f"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#f5a524" stop-opacity=".9"/><stop offset="1" stop-color="#f5a524" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="fadeg" x1="540" x2="1200" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".3" stop-color="#fff" stop-opacity="1"/>
+    <stop offset=".88" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+  <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="320"><rect x="540" y="0" width="660" height="320" fill="url(#fadeg)"/></mask>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".035"/>
+  </pattern>
+  <clipPath id="clip"><rect width="1200" height="320" rx="18"/></clipPath>
+</defs>
+<style>
+  .t,.c{animation-duration:0.9s;animation-timing-function:linear;animation-iteration-count:infinite}
+  @keyframes flT{0.00%{transform:rotate(2.81deg)}4.17%{transform:rotate(7.82deg)}8.33%{transform:rotate(12.40deg)}12.50%{transform:rotate(16.61deg)}16.67%{transform:rotate(20.49deg)}20.83%{transform:rotate(24.05deg)}25.00%{transform:rotate(27.29deg)}29.17%{transform:rotate(30.19deg)}33.33%{transform:rotate(32.72deg)}37.50%{transform:rotate(34.87deg)}41.67%{transform:rotate(36.59deg)}45.83%{transform:rotate(37.81deg)}50.00%{transform:rotate(38.45deg)}54.17%{transform:rotate(44.96deg)}58.33%{transform:rotate(49.44deg)}62.50%{transform:rotate(51.70deg)}66.67%{transform:rotate(51.53deg)}70.83%{transform:rotate(48.84deg)}75.00%{transform:rotate(43.91deg)}79.17%{transform:rotate(37.36deg)}83.33%{transform:rotate(30.00deg)}87.50%{transform:rotate(22.54deg)}91.67%{transform:rotate(15.44deg)}95.83%{transform:rotate(8.90deg)}100.00%{transform:rotate(2.81deg)}}
+@keyframes flC{0.00%{transform:rotate(-40.36deg)}4.17%{transform:rotate(-44.64deg)}8.33%{transform:rotate(-47.91deg)}12.50%{transform:rotate(-50.34deg)}16.67%{transform:rotate(-52.03deg)}20.83%{transform:rotate(-53.02deg)}25.00%{transform:rotate(-53.35deg)}29.17%{transform:rotate(-53.02deg)}33.33%{transform:rotate(-52.03deg)}37.50%{transform:rotate(-50.34deg)}41.67%{transform:rotate(-47.91deg)}45.83%{transform:rotate(-44.64deg)}50.00%{transform:rotate(-40.36deg)}54.17%{transform:rotate(-52.65deg)}58.33%{transform:rotate(-63.38deg)}62.50%{transform:rotate(-72.46deg)}66.67%{transform:rotate(-79.50deg)}70.83%{transform:rotate(-84.01deg)}75.00%{transform:rotate(-85.57deg)}79.17%{transform:rotate(-84.01deg)}83.33%{transform:rotate(-79.50deg)}87.50%{transform:rotate(-72.46deg)}91.67%{transform:rotate(-63.38deg)}95.83%{transform:rotate(-52.65deg)}100.00%{transform:rotate(-40.36deg)}}
+@keyframes rrT{0.00%{transform:rotate(2.81deg)}4.17%{transform:rotate(7.82deg)}8.33%{transform:rotate(12.40deg)}12.50%{transform:rotate(16.61deg)}16.67%{transform:rotate(20.49deg)}20.83%{transform:rotate(24.05deg)}25.00%{transform:rotate(27.29deg)}29.17%{transform:rotate(30.19deg)}33.33%{transform:rotate(32.72deg)}37.50%{transform:rotate(34.87deg)}41.67%{transform:rotate(36.59deg)}45.83%{transform:rotate(37.81deg)}50.00%{transform:rotate(38.45deg)}54.17%{transform:rotate(44.96deg)}58.33%{transform:rotate(49.44deg)}62.50%{transform:rotate(51.70deg)}66.67%{transform:rotate(51.53deg)}70.83%{transform:rotate(48.84deg)}75.00%{transform:rotate(43.91deg)}79.17%{transform:rotate(37.36deg)}83.33%{transform:rotate(30.00deg)}87.50%{transform:rotate(22.54deg)}91.67%{transform:rotate(15.44deg)}95.83%{transform:rotate(8.90deg)}100.00%{transform:rotate(2.81deg)}}
+@keyframes rrC{0.00%{transform:rotate(-40.36deg)}4.17%{transform:rotate(-44.64deg)}8.33%{transform:rotate(-47.91deg)}12.50%{transform:rotate(-50.34deg)}16.67%{transform:rotate(-52.03deg)}20.83%{transform:rotate(-53.02deg)}25.00%{transform:rotate(-53.35deg)}29.17%{transform:rotate(-53.02deg)}33.33%{transform:rotate(-52.03deg)}37.50%{transform:rotate(-50.34deg)}41.67%{transform:rotate(-47.91deg)}45.83%{transform:rotate(-44.64deg)}50.00%{transform:rotate(-40.36deg)}54.17%{transform:rotate(-52.65deg)}58.33%{transform:rotate(-63.38deg)}62.50%{transform:rotate(-72.46deg)}66.67%{transform:rotate(-79.50deg)}70.83%{transform:rotate(-84.01deg)}75.00%{transform:rotate(-85.57deg)}79.17%{transform:rotate(-84.01deg)}83.33%{transform:rotate(-79.50deg)}87.50%{transform:rotate(-72.46deg)}91.67%{transform:rotate(-63.38deg)}95.83%{transform:rotate(-52.65deg)}100.00%{transform:rotate(-40.36deg)}}
+@keyframes frT{0.00%{transform:rotate(38.45deg)}4.17%{transform:rotate(44.96deg)}8.33%{transform:rotate(49.44deg)}12.50%{transform:rotate(51.70deg)}16.67%{transform:rotate(51.53deg)}20.83%{transform:rotate(48.84deg)}25.00%{transform:rotate(43.91deg)}29.17%{transform:rotate(37.36deg)}33.33%{transform:rotate(30.00deg)}37.50%{transform:rotate(22.54deg)}41.67%{transform:rotate(15.44deg)}45.83%{transform:rotate(8.90deg)}50.00%{transform:rotate(2.81deg)}54.17%{transform:rotate(7.82deg)}58.33%{transform:rotate(12.40deg)}62.50%{transform:rotate(16.61deg)}66.67%{transform:rotate(20.49deg)}70.83%{transform:rotate(24.05deg)}75.00%{transform:rotate(27.29deg)}79.17%{transform:rotate(30.19deg)}83.33%{transform:rotate(32.72deg)}87.50%{transform:rotate(34.87deg)}91.67%{transform:rotate(36.59deg)}95.83%{transform:rotate(37.81deg)}100.00%{transform:rotate(38.45deg)}}
+@keyframes frC{0.00%{transform:rotate(-40.36deg)}4.17%{transform:rotate(-52.65deg)}8.33%{transform:rotate(-63.38deg)}12.50%{transform:rotate(-72.46deg)}16.67%{transform:rotate(-79.50deg)}20.83%{transform:rotate(-84.01deg)}25.00%{transform:rotate(-85.57deg)}29.17%{transform:rotate(-84.01deg)}33.33%{transform:rotate(-79.50deg)}37.50%{transform:rotate(-72.46deg)}41.67%{transform:rotate(-63.38deg)}45.83%{transform:rotate(-52.65deg)}50.00%{transform:rotate(-40.36deg)}54.17%{transform:rotate(-44.64deg)}58.33%{transform:rotate(-47.91deg)}62.50%{transform:rotate(-50.34deg)}66.67%{transform:rotate(-52.03deg)}70.83%{transform:rotate(-53.02deg)}75.00%{transform:rotate(-53.35deg)}79.17%{transform:rotate(-53.02deg)}83.33%{transform:rotate(-52.03deg)}87.50%{transform:rotate(-50.34deg)}91.67%{transform:rotate(-47.91deg)}95.83%{transform:rotate(-44.64deg)}100.00%{transform:rotate(-40.36deg)}}
+@keyframes rlT{0.00%{transform:rotate(38.45deg)}4.17%{transform:rotate(44.96deg)}8.33%{transform:rotate(49.44deg)}12.50%{transform:rotate(51.70deg)}16.67%{transform:rotate(51.53deg)}20.83%{transform:rotate(48.84deg)}25.00%{transform:rotate(43.91deg)}29.17%{transform:rotate(37.36deg)}33.33%{transform:rotate(30.00deg)}37.50%{transform:rotate(22.54deg)}41.67%{transform:rotate(15.44deg)}45.83%{transform:rotate(8.90deg)}50.00%{transform:rotate(2.81deg)}54.17%{transform:rotate(7.82deg)}58.33%{transform:rotate(12.40deg)}62.50%{transform:rotate(16.61deg)}66.67%{transform:rotate(20.49deg)}70.83%{transform:rotate(24.05deg)}75.00%{transform:rotate(27.29deg)}79.17%{transform:rotate(30.19deg)}83.33%{transform:rotate(32.72deg)}87.50%{transform:rotate(34.87deg)}91.67%{transform:rotate(36.59deg)}95.83%{transform:rotate(37.81deg)}100.00%{transform:rotate(38.45deg)}}
+@keyframes rlC{0.00%{transform:rotate(-40.36deg)}4.17%{transform:rotate(-52.65deg)}8.33%{transform:rotate(-63.38deg)}12.50%{transform:rotate(-72.46deg)}16.67%{transform:rotate(-79.50deg)}20.83%{transform:rotate(-84.01deg)}25.00%{transform:rotate(-85.57deg)}29.17%{transform:rotate(-84.01deg)}33.33%{transform:rotate(-79.50deg)}37.50%{transform:rotate(-72.46deg)}41.67%{transform:rotate(-63.38deg)}45.83%{transform:rotate(-52.65deg)}50.00%{transform:rotate(-40.36deg)}54.17%{transform:rotate(-44.64deg)}58.33%{transform:rotate(-47.91deg)}62.50%{transform:rotate(-50.34deg)}66.67%{transform:rotate(-52.03deg)}70.83%{transform:rotate(-53.02deg)}75.00%{transform:rotate(-53.35deg)}79.17%{transform:rotate(-53.02deg)}83.33%{transform:rotate(-52.03deg)}87.50%{transform:rotate(-50.34deg)}91.67%{transform:rotate(-47.91deg)}95.83%{transform:rotate(-44.64deg)}100.00%{transform:rotate(-40.36deg)}}
+
+  .bob{animation:bob 0.45s ease-in-out infinite}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-2.5px)}}
+  .head{animation:head 3.6s ease-in-out infinite;transform-origin:975px 170px}
+  @keyframes head{0%,100%{transform:rotate(0)}40%{transform:rotate(-4deg)}60%{transform:rotate(3deg)}}
+  .eye{animation:blink 5s infinite;transform-origin:1017px 152px}
+  @keyframes blink{0%,93%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+  .ground{animation:roll 0.900s linear infinite}
+  @keyframes roll{to{transform:translateX(-108px)}}
+  .rays line{stroke:#f5a524;stroke-width:1;opacity:0;animation:ray 1.8s linear infinite}
+  .rays circle{fill:#f5a524;opacity:0;animation:hit 1.8s linear infinite}
+  @keyframes ray{0%{opacity:.55}18%{opacity:0}100%{opacity:0}}
+  @keyframes hit{0%{opacity:1}30%{opacity:0}100%{opacity:0}}
+  .puck{animation:spin .6s linear infinite;transform-origin:899px 148px}
+  @keyframes spin{0%{transform:scaleX(1)}50%{transform:scaleX(.55)}100%{transform:scaleX(1)}}
+  .cursor{animation:cur 1.1s steps(1) infinite}
+  @keyframes cur{50%{opacity:0}}
+  .mono{font-family:ui-monospace,SFMono-Regular,'Cascadia Mono',Menlo,Consolas,monospace}
+  .sans{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#clip)">
+<rect width="1200" height="320" fill="url(#bg)"/>
+<rect width="1200" height="320" fill="url(#grid)"/>
+
+<!-- text -->
+<text x="64" y="86" class="mono" font-size="15" fill="#f5a524" letter-spacing="1.5">FINAL-YEAR EE · UNIVERSITY OF MORATUWA · 2027</text>
+<text x="62" y="150" class="sans" font-size="58" font-weight="700" fill="#efece6" letter-spacing="-1">Sahas Eashan</text>
+<text x="64" y="192" class="sans" font-size="22" fill="#a9a69f">I build software that connects AI to real robots.</text>
+<g class="mono" font-size="14" fill="#cfccc5" text-anchor="middle"><rect x="64" y="216" width="71" height="28" rx="6" fill="#1b1e23" stroke="#2c3037"/><text x="100" y="235">ROS 2</text><rect x="143.0" y="216" width="62" height="28" rx="6" fill="#1b1e23" stroke="#2c3037"/><text x="174" y="235">Nav2</text><rect x="212.6" y="216" width="62" height="28" rx="6" fill="#1b1e23" stroke="#2c3037"/><text x="243" y="235">SLAM</text><rect x="282.2" y="216" width="137" height="28" rx="6" fill="#1b1e23" stroke="#2c3037"/><text x="351" y="235">VLA policies</text><rect x="427.0" y="216" width="118" height="28" rx="6" fill="#1b1e23" stroke="#2c3037"/><text x="486" y="235">LLM agents</text></g>
+<text x="64" y="282" class="mono" font-size="13" fill="#6f6c66">$ ros2 launch go2_bringup explore.launch.py<tspan class="cursor" fill="#f5a524"> ▍</tspan></text>
+
+<!-- ground -->
+<g mask="url(#fade)">
+<line x1="560" y1="272" x2="1200" y2="272" stroke="#f5a524" stroke-opacity=".12"/>
+<g class="ground" fill="#f5a524" fill-opacity=".45"><circle cx="560" cy="272" r="1.6"/><circle cx="578" cy="272" r="1.6"/><circle cx="596" cy="272" r="1.6"/><circle cx="614" cy="272" r="1.6"/><circle cx="632" cy="272" r="1.6"/><circle cx="650" cy="272" r="1.6"/><circle cx="668" cy="272" r="1.6"/><circle cx="686" cy="272" r="1.6"/><circle cx="704" cy="272" r="1.6"/><circle cx="722" cy="272" r="1.6"/><circle cx="740" cy="272" r="1.6"/><circle cx="758" cy="272" r="1.6"/><circle cx="776" cy="272" r="1.6"/><circle cx="794" cy="272" r="1.6"/><circle cx="812" cy="272" r="1.6"/><circle cx="830" cy="272" r="1.6"/><circle cx="848" cy="272" r="1.6"/><circle cx="866" cy="272" r="1.6"/><circle cx="884" cy="272" r="1.6"/><circle cx="902" cy="272" r="1.6"/><circle cx="920" cy="272" r="1.6"/><circle cx="938" cy="272" r="1.6"/><circle cx="956" cy="272" r="1.6"/><circle cx="974" cy="272" r="1.6"/><circle cx="992" cy="272" r="1.6"/><circle cx="1010" cy="272" r="1.6"/><circle cx="1028" cy="272" r="1.6"/><circle cx="1046" cy="272" r="1.6"/><circle cx="1064" cy="272" r="1.6"/><circle cx="1082" cy="272" r="1.6"/><circle cx="1100" cy="272" r="1.6"/><circle cx="1118" cy="272" r="1.6"/><circle cx="1136" cy="272" r="1.6"/><circle cx="1154" cy="272" r="1.6"/><circle cx="1172" cy="272" r="1.6"/><circle cx="1190" cy="272" r="1.6"/><circle cx="1208" cy="272" r="1.6"/><circle cx="1226" cy="272" r="1.6"/><circle cx="1244" cy="272" r="1.6"/><circle cx="1262" cy="272" r="1.6"/><circle cx="1280" cy="272" r="1.6"/><circle cx="1298" cy="272" r="1.6"/><circle cx="1316" cy="272" r="1.6"/><circle cx="1334" cy="272" r="1.6"/><circle cx="1352" cy="272" r="1.6"/><circle cx="1370" cy="272" r="1.6"/><circle cx="1388" cy="272" r="1.6"/></g>
+<g class="ground" fill="#6fd3c7" fill-opacity=".35"><circle cx="560" cy="289" r="1.1"/><circle cx="596" cy="289" r="1.1"/><circle cx="632" cy="289" r="1.1"/><circle cx="668" cy="289" r="1.1"/><circle cx="704" cy="289" r="1.1"/><circle cx="740" cy="289" r="1.1"/><circle cx="776" cy="289" r="1.1"/><circle cx="812" cy="289" r="1.1"/><circle cx="848" cy="289" r="1.1"/><circle cx="884" cy="289" r="1.1"/><circle cx="920" cy="289" r="1.1"/><circle cx="956" cy="289" r="1.1"/><circle cx="992" cy="289" r="1.1"/><circle cx="1028" cy="289" r="1.1"/><circle cx="1064" cy="289" r="1.1"/><circle cx="1100" cy="289" r="1.1"/><circle cx="1136" cy="289" r="1.1"/><circle cx="1172" cy="289" r="1.1"/><circle cx="1208" cy="289" r="1.1"/><circle cx="1244" cy="289" r="1.1"/><circle cx="1280" cy="289" r="1.1"/><circle cx="1316" cy="289" r="1.1"/><circle cx="1352" cy="289" r="1.1"/><circle cx="1388" cy="289" r="1.1"/></g>
+<g class="rays"><line x1="899" y1="144" x2="665" y2="270" style="animation-delay:-0.00s"/><circle cx="665" cy="270" r="3" style="animation-delay:-0.00s"/><line x1="899" y1="144" x2="735" y2="270" style="animation-delay:-0.20s"/><circle cx="735" cy="270" r="3" style="animation-delay:-0.20s"/><line x1="899" y1="144" x2="805" y2="270" style="animation-delay:-0.40s"/><circle cx="805" cy="270" r="3" style="animation-delay:-0.40s"/><line x1="899" y1="144" x2="875" y2="270" style="animation-delay:-0.60s"/><circle cx="875" cy="270" r="3" style="animation-delay:-0.60s"/><line x1="899" y1="144" x2="945" y2="270" style="animation-delay:-0.80s"/><circle cx="945" cy="270" r="3" style="animation-delay:-0.80s"/><line x1="899" y1="144" x2="1015" y2="270" style="animation-delay:-1.00s"/><circle cx="1015" cy="270" r="3" style="animation-delay:-1.00s"/><line x1="899" y1="144" x2="1085" y2="270" style="animation-delay:-1.20s"/><circle cx="1085" cy="270" r="3" style="animation-delay:-1.20s"/><line x1="899" y1="144" x2="1155" y2="270" style="animation-delay:-1.40s"/><circle cx="1155" cy="270" r="3" style="animation-delay:-1.40s"/><line x1="899" y1="144" x2="1225" y2="270" style="animation-delay:-1.60s"/><circle cx="1225" cy="270" r="3" style="animation-delay:-1.60s"/></g>
+</g>
+<ellipse cx="905" cy="274" rx="110" ry="7" fill="#000" opacity=".45"/>
+
+<!-- dog: far legs, body, near legs -->
+<g transform="translate(905,180)">
+  
+  <g transform="translate(58,4)">
+    <g class="t frT" style="animation-name:frT">
+      <rect x="-7" y="-4" width="14" height="52" rx="7" fill="#7d7b76"/>
+      <circle r="8.5" fill="#1d1f23"/>
+      <g transform="translate(0,46)">
+        <g class="c" style="animation-name:frC">
+          <rect x="-5" y="-3" width="10" height="51" rx="5" fill="#1a1c20"/>
+          <circle r="6" fill="#7d7b76"/>
+          <ellipse cx="0" cy="48" rx="7" ry="5.5" fill="#6b4d1a"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  
+  <g transform="translate(-58,4)">
+    <g class="t rrT" style="animation-name:rrT">
+      <rect x="-7" y="-4" width="14" height="52" rx="7" fill="#7d7b76"/>
+      <circle r="8.5" fill="#1d1f23"/>
+      <g transform="translate(0,46)">
+        <g class="c" style="animation-name:rrC">
+          <rect x="-5" y="-3" width="10" height="51" rx="5" fill="#1a1c20"/>
+          <circle r="6" fill="#7d7b76"/>
+          <ellipse cx="0" cy="48" rx="7" ry="5.5" fill="#6b4d1a"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</g>
+<g class="bob">
+  <g transform="translate(905,180)">
+    <rect x="-82" y="-24" width="164" height="46" rx="18" fill="#e4e1da"/>
+    <rect x="-82" y="6" width="164" height="16" rx="8" fill="#c9c5bd"/>
+    <path d="M-50 -10 H40" stroke="#b9b5ad" stroke-width="2" stroke-linecap="round"/>
+    <rect x="-66" y="-6" width="22" height="10" rx="3" fill="#2b2e34"/>
+    <circle cx="-55" cy="-1" r="2" fill="#6fd3c7"/>
+    <g class="puck">
+      <rect x="-24" y="-40" width="36" height="17" rx="5" fill="#25282d"/>
+      <rect x="-20" y="-35" width="28" height="4" rx="2" fill="#f5a524" opacity=".85"/>
+    </g>
+  </g>
+  <g class="head">
+    <g transform="translate(905,180)">
+      <rect x="64" y="-44" width="66" height="42" rx="14" fill="#e4e1da"/>
+      <rect x="92" y="-37" width="34" height="22" rx="8" fill="#15171a"/>
+      <g class="eye"><rect x="104" y="-31" width="16" height="7" rx="3.5" fill="#f5a524"/></g>
+      <circle cx="112" cy="-28" r="16" fill="url(#glow)" opacity=".35"/>
+    </g>
+  </g>
+  <g transform="translate(905,180)">
+    
+  <g transform="translate(58,4)">
+    <g class="t flT" style="animation-name:flT">
+      <rect x="-7" y="-4" width="14" height="52" rx="7" fill="#d6d3cc"/>
+      <circle r="8.5" fill="#2b2e34"/>
+      <g transform="translate(0,46)">
+        <g class="c" style="animation-name:flC">
+          <rect x="-5" y="-3" width="10" height="51" rx="5" fill="#2b2e34"/>
+          <circle r="6" fill="#d6d3cc"/>
+          <ellipse cx="0" cy="48" rx="7" ry="5.5" fill="#f5a524"/>
+        </g>
+      </g>
+    </g>
+  </g>
+    
+  <g transform="translate(-58,4)">
+    <g class="t rlT" style="animation-name:rlT">
+      <rect x="-7" y="-4" width="14" height="52" rx="7" fill="#d6d3cc"/>
+      <circle r="8.5" fill="#2b2e34"/>
+      <g transform="translate(0,46)">
+        <g class="c" style="animation-name:rlC">
+          <rect x="-5" y="-3" width="10" height="51" rx="5" fill="#2b2e34"/>
+          <circle r="6" fill="#d6d3cc"/>
+          <ellipse cx="0" cy="48" rx="7" ry="5.5" fill="#f5a524"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  </g>
+</g>
+
+</g>
+<rect x=".5" y=".5" width="1199" height="319" rx="18" fill="none" stroke="#2a2d33"/>
+</svg>
