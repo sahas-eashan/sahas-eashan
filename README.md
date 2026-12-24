@@ -14,15 +14,15 @@ I'm Sahas, a final-year Electronic & Telecommunication Engineering student at th
 
 <table>
   <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/Unitree-Go2-Physical-AI-Integration/go2-voice-nav"><img src="media/voice-nav.webp" width="280" alt="Unitree Go2 walking to a destination it was asked for by voice"></a><br>
+    <td align="center" valign="top">
+      <a href="https://github.com/Unitree-Go2-Physical-AI-Integration/go2-voice-nav"><img src="media/voice-nav-wide.webp" width="520" alt="Unitree Go2 walking across an office to a destination it was asked for by voice"></a><br>
       <strong>Voice to Nav2 on a real Go2</strong><br>
-      <sub>Ask for a place, the robot walks there. Sped up about 6×.</sub>
+      <sub>Ask for a place, the robot walks there. Sped up 4×.</sub>
     </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/sahas-eashan/openvla-oft-case-study"><img src="media/go2-d1.webp" width="210" alt="Unitree Go2 with a D1 arm mounted on its back"></a><br>
-      <strong>Go2 + D1 mobile manipulator</strong><br>
-      <sub>Final-year project hardware. Sped up 4×. <a href="media/unitree-go2-d1.jpg">Photo</a></sub>
+    <td align="center" valign="top">
+      <a href="https://github.com/sahas-eashan/openvla-oft-case-study"><img src="media/go2-d1.webp" width="236" alt="Unitree Go2 with a D1 arm mounted on its back"></a><br>
+      <strong>Go2 + D1 arm</strong><br>
+      <sub>Final-year project. Sped up 4×.</sub>
     </td>
   </tr>
 </table>
@@ -49,13 +49,23 @@ In a separate course project I compared fine-tuning methods for the 7B OpenVLA-O
 | BF16 LoRA | 19.40 GiB | 25/30 |
 | 4-bit QLoRA | **12.43 GiB** | **29/30** |
 
-With one seed per method, the success difference is not statistically significant (p = 0.195), and the repo says so.
-
 ## <img src="media/icons/layers.svg" width="22" height="22" alt=""> Other work
 
 - **[Guest Experience Optimizer](https://github.com/sahas-eashan/guest-experience-optimizer).** Winner, ICDS 2025 Mini-Hackathon. Predicts a hotel guest's satisfaction risk before arrival and drafts an intervention for staff to review.
 - **[MRNet reproduction](https://github.com/sahas-eashan/MRNet_CVPR_2021_rebuild).** Re-implemented a CVPR 2021 multi-rater segmentation paper. Matched or beat the published soft Dice on 4 of 5 QUBIQ tasks.
-- **Competitions.** Nine first places in national hackathons and programming contests (2024–26), with team TheByteForce. 2nd Runner-Up, IESL RoboGames 2024, university category.
+- **Competitions.** Nine first places in national hackathons and programming contests (2024–26).
+  <details>
+  <summary>Some of the wins</summary>
+
+  - ProxyMaze '26: winner (PriceSync, proxy-aware price intelligence)
+  - DeploySprint 2026: 1st place
+  - CryptX Hackathon 2026: 1st place (CrisisConnect)
+  - ICDS 2025 Mini-Hackathon: champion (guest experience optimizer)
+  - CodeRally 6.0: Advanced Tier winner, from 250+ teams
+  - SLIIT CodeFest Algothon 2025: 1st place
+  - Enigma 2.0: winner (inter-university maths)
+
+  </details>
 
 <details>
 <summary>More projects</summary>
