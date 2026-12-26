@@ -51,7 +51,7 @@ In a separate course project I compared fine-tuning methods for the 7B OpenVLA-O
 
 ## <img src="media/icons/layers.svg" width="22" height="22" alt=""> Other work
 
-- **[Guest Experience Optimizer](https://github.com/sahas-eashan/guest-experience-optimizer).** Winner, ICDS 2025 Mini-Hackathon. Predicts a hotel guest's satisfaction risk before arrival and drafts an intervention for staff to review.
+- **[Guest Experience Optimizer](https://github.com/sahas-eashan/guest-experience-optimizer).** 1st place, ICDS 2025 Mini-Hackathon. Predicts a hotel guest's satisfaction risk before arrival and drafts an intervention for staff to review.
 - **[MRNet reproduction](https://github.com/sahas-eashan/MRNet_CVPR_2021_rebuild).** Re-implemented a CVPR 2021 multi-rater segmentation paper. Matched or beat the published soft Dice on 4 of 5 QUBIQ tasks.
 - **Competitions.** 10 first places in national hackathons and programming contests (2025–26).
   <details>
@@ -79,7 +79,7 @@ In a separate course project I compared fine-tuning methods for the 7B OpenVLA-O
 - [RoboGames autonomous robot](https://github.com/sahas-eashan/BB-Alr-8): Kobuki base, Kinect, target tracking with lost-target recovery.
 - [Omni-directional robot](https://github.com/sahas-eashan/OmniDirectionalRobot-EN2160): Mecanum drive, custom PCBs, RS485 between controllers.
 - [Lake water quality prediction](https://github.com/sahas-eashan/Lake-Water-Quality-Prediction-System): LSTM forecasting, and an XGBoost model compiled to C to run on an ESP32.
-- [CrisisConnect](https://github.com/sahas-eashan/Cryptx--Hackathon): winner, CryptX Hackathon 2026. Disaster response platform with geofenced alerts and safe-zone routing.
+- [CrisisConnect](https://github.com/sahas-eashan/Cryptx--Hackathon): 1st place, CryptX Hackathon 2026, and 2nd place, CodeArena '26. Disaster response platform with geofenced alerts and safe-zone routing.
 - [Bioplastic Revolution](https://medium.com/@Banuka_Liyanage/plastic-from-seaweed-69f94c5d71a1): team project making biodegradable film from seaweed. 1st place at GENESIZ '25, PLEASE Hack 2025 finalist.
 - [Robotic Design Project](https://github.com/sahas-eashan/Robotic-Design-Project): line navigation and box manipulation.
 - [ESP32 Medibox](https://github.com/sahas-eashan/ESP32-Medibox-Project---EN2853): medicine reminders and environment monitoring.
