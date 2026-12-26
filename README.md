@@ -53,17 +53,23 @@ In a separate course project I compared fine-tuning methods for the 7B OpenVLA-O
 
 - **[Guest Experience Optimizer](https://github.com/sahas-eashan/guest-experience-optimizer).** Winner, ICDS 2025 Mini-Hackathon. Predicts a hotel guest's satisfaction risk before arrival and drafts an intervention for staff to review.
 - **[MRNet reproduction](https://github.com/sahas-eashan/MRNet_CVPR_2021_rebuild).** Re-implemented a CVPR 2021 multi-rater segmentation paper. Matched or beat the published soft Dice on 4 of 5 QUBIQ tasks.
-- **Competitions.** Nine first places in national hackathons and programming contests (2024–26).
+- **Competitions.** 10 first places in national hackathons and programming contests (2025–26).
   <details>
-  <summary>Some of the wins</summary>
+  <summary>All results</summary>
 
-  - ProxyMaze '26: winner (PriceSync, proxy-aware price intelligence)
-  - DeploySprint 2026: 1st place
-  - CryptX Hackathon 2026: 1st place (CrisisConnect)
-  - ICDS 2025 Mini-Hackathon: champion (guest experience optimizer)
-  - CodeRally 6.0: Advanced Tier winner, from 250+ teams
-  - SLIIT CodeFest Algothon 2025: 1st place
-  - Enigma 2.0: winner (inter-university maths)
+  - 1st place: GENESIZ '26, KDU
+  - 1st place: ProxyMaze '26 (PriceSync, proxy-aware price intelligence)
+  - 1st place: DeploySprint 2026
+  - 1st place: CryptX Hackathon 2026 (CrisisConnect)
+  - 1st place: Beauty of Cloud 2.0, IEEE CS USJ
+  - 1st place: ICDS 2025 Mini-Hackathon (guest experience optimizer)
+  - 1st place: CodeRally 6.0, Advanced tier, from 250+ teams
+  - 1st place: SLIIT CodeFest Algothon 2025
+  - 1st place: Enigma 2.0 (inter-university maths)
+  - 1st place: GENESIZ '25 (Bioplastic Revolution)
+  - 2nd place: SLIIT CodeFest Algothon 2026, MoraXtreme 11.0, Capture the Throne CTF, CodeArena '26, HaXtreme 4.0, SLIITXTREME 4.0
+  - 3rd place: CodeRally 7.0 (Advanced), GenZipher 2025 (plus AI Integration Prize), IESL RoboGames 2024
+  - Finalist: PLEASE Hack 2025 (SACEP), top 3 innovations from Sri Lanka (Bioplastic Revolution)
 
   </details>
 
@@ -74,6 +80,7 @@ In a separate course project I compared fine-tuning methods for the 7B OpenVLA-O
 - [Omni-directional robot](https://github.com/sahas-eashan/OmniDirectionalRobot-EN2160): Mecanum drive, custom PCBs, RS485 between controllers.
 - [Lake water quality prediction](https://github.com/sahas-eashan/Lake-Water-Quality-Prediction-System): LSTM forecasting, and an XGBoost model compiled to C to run on an ESP32.
 - [CrisisConnect](https://github.com/sahas-eashan/Cryptx--Hackathon): winner, CryptX Hackathon 2026. Disaster response platform with geofenced alerts and safe-zone routing.
+- [Bioplastic Revolution](https://medium.com/@Banuka_Liyanage/plastic-from-seaweed-69f94c5d71a1): team project making biodegradable film from seaweed. 1st place at GENESIZ '25, PLEASE Hack 2025 finalist.
 - [Robotic Design Project](https://github.com/sahas-eashan/Robotic-Design-Project): line navigation and box manipulation.
 - [ESP32 Medibox](https://github.com/sahas-eashan/ESP32-Medibox-Project---EN2853): medicine reminders and environment monitoring.
 
