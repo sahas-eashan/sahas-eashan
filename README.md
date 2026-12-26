@@ -14,13 +14,13 @@ I'm Sahas, a final-year Electronic & Telecommunication Engineering student at th
 
 <table>
   <tr>
-    <td align="center" valign="top">
-      <a href="https://github.com/Unitree-Go2-Physical-AI-Integration/go2-voice-nav"><img src="media/voice-nav-wide.webp" width="520" alt="Unitree Go2 walking across an office to a destination it was asked for by voice"></a><br>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/Unitree-Go2-Physical-AI-Integration/go2-voice-nav"><img src="media/voice-nav-full.webp" width="340" alt="The full voice navigation run: the SLAM map on a laptop, then the Unitree Go2 walking across the office to the requested place"></a><br>
       <strong>Voice to Nav2 on a real Go2</strong><br>
-      <sub>Ask for a place, the robot walks there. Sped up 4×.</sub>
+      <sub>Ask for a place, the robot walks there. The full run, with the SLAM map it plans on. Sped up.</sub>
     </td>
-    <td align="center" valign="top">
-      <a href="https://github.com/sahas-eashan/openvla-oft-case-study"><img src="media/go2-d1.webp" width="236" alt="Unitree Go2 with a D1 arm mounted on its back"></a><br>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/sahas-eashan/openvla-oft-case-study"><img src="media/go2-d1.webp" width="340" alt="Unitree Go2 with a D1 arm mounted on its back"></a><br>
       <strong>Go2 + D1 arm</strong><br>
       <sub>Final-year project. Sped up 4×.</sub>
     </td>
